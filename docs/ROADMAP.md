@@ -80,7 +80,7 @@ Every task carries a badge: 🔵 in progress · ⚠️ stuck · ❌ not started.
 ## Status (auto-updated)
 
 <!-- ROADMAP:LAST_UPDATED -->
-**Last updated:** 2026-12-13 · `894c398f4` · docs: auto-update roadmap (#1492) [skip render]
+**Last updated:** 2026-12-15 · `32f402f98` · docs: auto-update roadmap (#1493) [skip render]
 <!-- /ROADMAP:LAST_UPDATED -->
 
 The stamp above, the activity table in the Changelog, the Production-findings
